@@ -1,0 +1,2 @@
+# Este laboratorio usa solo librerias estandar de Python.
+# No necesitas instalar paquetes adicionales.
